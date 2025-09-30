@@ -650,7 +650,8 @@ func inlineLabelValues(lvs []string, curry []curriedLabelValue) []string {
 			iCurry++
 			continue
 		}
-		labelValues[i] = lvs[iLVs]
+		// force a copy of the string buffer to avoid config memory leak
+		labelValues[i] = string([]byte(lvs[iLVs]))
 		iLVs++
 	}
 	return labelValues
