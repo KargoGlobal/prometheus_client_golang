@@ -29,8 +29,8 @@ import (
 	"github.com/klauspost/compress/zstd"
 	dto "github.com/prometheus/client_model/go"
 
-	"github.com/prometheus/client_golang/prometheus"
-	_ "github.com/prometheus/client_golang/prometheus/promhttp/zstd"
+	"github.com/KargoGlobal/prometheus_client_golang/prometheus"
+	_ "github.com/KargoGlobal/prometheus_client_golang/prometheus/promhttp/zstd"
 )
 
 type errorCollector struct{}

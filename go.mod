@@ -1,4 +1,4 @@
-module github.com/prometheus/client_golang
+module github.com/KargoGlobal/prometheus_client_golang
 
 go 1.23.0
 

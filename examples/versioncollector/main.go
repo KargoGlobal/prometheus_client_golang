@@ -23,9 +23,9 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/prometheus/client_golang/prometheus"
-	"github.com/prometheus/client_golang/prometheus/collectors/version"
-	"github.com/prometheus/client_golang/prometheus/promhttp"
+	"github.com/KargoGlobal/prometheus_client_golang/prometheus"
+	"github.com/KargoGlobal/prometheus_client_golang/prometheus/collectors/version"
+	"github.com/KargoGlobal/prometheus_client_golang/prometheus/promhttp"
 )
 
 var addr = flag.String("listen-address", ":8080", "The address to listen on for HTTP requests.")

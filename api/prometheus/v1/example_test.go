@@ -24,8 +24,8 @@ import (
 
 	"github.com/prometheus/common/config"
 
-	"github.com/prometheus/client_golang/api"
-	v1 "github.com/prometheus/client_golang/api/prometheus/v1"
+	"github.com/KargoGlobal/prometheus_client_golang/api"
+	v1 "github.com/KargoGlobal/prometheus_client_golang/api/prometheus/v1"
 )
 
 const DemoPrometheusURL = "https://demo.prometheus.io:443"

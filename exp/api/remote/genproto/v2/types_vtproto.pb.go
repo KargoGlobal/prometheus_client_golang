@@ -12,7 +12,7 @@ import (
 
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 
-	protohelpers "github.com/prometheus/client_golang/exp/internal/github.com/planetscale/vtprotobuf/protohelpers"
+	protohelpers "github.com/KargoGlobal/prometheus_client_golang/exp/internal/github.com/planetscale/vtprotobuf/protohelpers"
 )
 
 const (

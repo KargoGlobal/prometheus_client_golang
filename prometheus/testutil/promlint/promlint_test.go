@@ -22,7 +22,7 @@ import (
 
 	dto "github.com/prometheus/client_model/go"
 
-	"github.com/prometheus/client_golang/prometheus/testutil/promlint"
+	"github.com/KargoGlobal/prometheus_client_golang/prometheus/testutil/promlint"
 )
 
 type test struct {

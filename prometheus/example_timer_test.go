@@ -17,7 +17,7 @@ import (
 	"math/rand"
 	"time"
 
-	"github.com/prometheus/client_golang/prometheus"
+	"github.com/KargoGlobal/prometheus_client_golang/prometheus"
 )
 
 var requestDuration = prometheus.NewHistogram(prometheus.HistogramOpts{

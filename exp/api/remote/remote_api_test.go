@@ -30,8 +30,8 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/testing/protocmp"
 
-	writev2 "github.com/prometheus/client_golang/exp/api/remote/genproto/v2"
-	"github.com/prometheus/client_golang/exp/internal/github.com/efficientgo/core/backoff"
+	writev2 "github.com/KargoGlobal/prometheus_client_golang/exp/api/remote/genproto/v2"
+	"github.com/KargoGlobal/prometheus_client_golang/exp/internal/github.com/efficientgo/core/backoff"
 )
 
 func TestRetryAfterDuration(t *testing.T) {

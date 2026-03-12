@@ -29,7 +29,7 @@ import (
 
 	"github.com/klauspost/compress/zstd"
 
-	"github.com/prometheus/client_golang/prometheus/promhttp/internal"
+	"github.com/KargoGlobal/prometheus_client_golang/prometheus/promhttp/internal"
 )
 
 func init() {
